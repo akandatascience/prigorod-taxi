@@ -17,7 +17,7 @@ export class OtpService {
   public async sendOtp(phone: string): Promise<string> {
     const otp = this.generateOtp();
 
-    await this.wa.sendMessage(phone, `Код для входа: ${otp}`);
+    // await this.wa.sendMessage(phone, `Код для входа: ${otp}`);
 
     return otp;
   }

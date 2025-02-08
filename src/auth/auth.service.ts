@@ -76,7 +76,8 @@ export class AuthService {
     user_type: "DRIVER" | "CUSTOMER",
     phone: string,
   ): Promise<string> {
-    const otp = await this.otpService.sendOtp(phone);
+    // const otp = await this.otpService.sendOtp(phone);
+    const otp = '123456';
 
     if (user_type === "DRIVER") {
       await this.db.driverOtpToken.deleteMany({

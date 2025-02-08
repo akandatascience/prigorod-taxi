@@ -34,16 +34,18 @@ class EnvironmentVariables {
   /**
    * Base URL of the Whatsapp Messaging service
    */
+  @IsOptional()
   @IsUrl()
   @IsString()
-  WA_API_URL: string;
+  WA_API_URL?: string;
 
   /**
    * JWT Bearer token to use for authenticating with API
    * at WA_API_URL
    */
+  @IsOptional()
   @IsString()
-  WA_API_SECRET: string;
+  WA_API_SECRET?: string;
 }
 
 export function validate(config: Record<string, unknown>) {
