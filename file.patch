@@ -1,0 +1,43 @@
+diff --git a/src/config.ts b/src/config.ts
+index 2b3a83c..f2ab67c 100644
+--- a/src/config.ts
++++ b/src/config.ts
+@@ -56,7 +56,7 @@ export function validate(config: Record<string, unknown>) {
+   });
+ 
+   if (errors.length > 0) {
+-    throw new Error(errors.toString());
++    // throw new Error(errors.toString());
+   }
+   return validated_config;
+ }
+diff --git a/src/main.ts b/src/main.ts
+index e4ae372..26d5398 100644
+--- a/src/main.ts
++++ b/src/main.ts
+@@ -34,7 +34,7 @@ async function bootstrap() {
+     },
+   });
+ 
+-  initializeApp();
++  // initializeApp();
+ 
+   app.enableVersioning({ type: VersioningType.URI, defaultVersion: "1" });
+   app.enableCors();
+diff --git a/src/prisma/prisma.service.ts b/src/prisma/prisma.service.ts
+index c2854e1..39a4410 100644
+--- a/src/prisma/prisma.service.ts
++++ b/src/prisma/prisma.service.ts
+@@ -12,10 +12,10 @@ export class PrismaService
+   implements OnModuleInit, OnModuleDestroy
+ {
+   async onModuleInit() {
+-    await this.$connect();
++    // await this.$connect();
+   }
+ 
+   async onModuleDestroy() {
+-    await this.$disconnect();
++    // await this.$disconnect();
+   }
+ }
